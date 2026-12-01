@@ -9,7 +9,7 @@ on:
 jobs:
   unit-tests:
     name: Unit Tests
-    runs-on: macos-26
+    runs-on: xcode-27
  
     steps:
       - name: Checkout Repository
@@ -35,7 +35,7 @@ jobs:
  
   ui-tests:
     name: UI Tests
-    runs-on: macos-26
+    runs-on: xcode-27
  
     steps:
       - name: Checkout Repository
