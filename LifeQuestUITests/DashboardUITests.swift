@@ -18,6 +18,7 @@ final class DashboardUITests: XCTestCase {
     }
     
     override func tearDownWithError() throws {
+        app.terminate()
         app = nil
     }
     

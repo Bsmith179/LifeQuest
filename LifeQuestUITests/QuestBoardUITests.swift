@@ -16,6 +16,7 @@ final class QuestBoardUITests: XCTestCase {
     }
     
     override func tearDownWithError() throws {
+        app.terminate()
         app = nil
     }
     

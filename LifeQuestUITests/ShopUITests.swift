@@ -16,6 +16,7 @@ final class ShopUITests: XCTestCase {
     }
     
     override func tearDownWithError() throws {
+        app.terminate()
         app = nil
     }
     
