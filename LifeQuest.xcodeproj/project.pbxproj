@@ -57,9 +57,9 @@
 /* End PBXFileSystemSynchronizedBuildFileExceptionSet section */
 
 /* Begin PBXFileSystemSynchronizedRootGroup section */
-		288D772430ACA35600E020EA /* LifeQuestUITest */ = {
+		288D772430ACA35600E020EA /* LifeQuestUITests */ = {
 			isa = PBXFileSystemSynchronizedRootGroup;
-			path = LifeQuestUITest;
+			path = LifeQuestUITests;
 			sourceTree = "<group>";
 		};
 		2895296730503FBC00C3ACFE /* LifeQuest */ = {
@@ -108,7 +108,7 @@
 				289529AF305042CB00C3ACFE /* LifeQuestNoUI.xctestplan */,
 				2895296730503FBC00C3ACFE /* LifeQuest */,
 				2895297E30503FBC00C3ACFE /* LifeQuestTests */,
-				288D772430ACA35600E020EA /* LifeQuestUITest */,
+				288D772430ACA35600E020EA /* LifeQuestUITests */,
 				2895296630503FBC00C3ACFE /* Products */,
 				28DECD5C3050576A00F24B3F /* Screenshot 2026-09-08 at 10.44.55 AM.png */,
 				280AEB853059A63300E0EDDF /* Screenshot 2026-09-15 at 12.12.50 PM.png */,
@@ -147,7 +147,7 @@
 				288D772830ACA35600E020EA /* PBXTargetDependency */,
 			);
 			fileSystemSynchronizedGroups = (
-				288D772430ACA35600E020EA /* LifeQuestUITest */,
+				288D772430ACA35600E020EA /* LifeQuestUITests */,
 			);
 			name = LifeQuestUITest;
 			packageProductDependencies = (
