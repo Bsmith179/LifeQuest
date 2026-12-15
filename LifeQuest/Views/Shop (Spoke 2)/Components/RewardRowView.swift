@@ -6,7 +6,7 @@
 //
 
 import SwiftUI
- 
+
 struct RewardRowView: View {
     
     let reward: Reward
@@ -23,8 +23,21 @@ struct RewardRowView: View {
                     .font(.headline)
                 
                 HStack{
-                    Image(systemName: "circle.grid.hex.fill")
-                        .foregroundColor(.yellow)
+                    ZStack {
+                        ForEach(0..<8) { i in
+                            Image(systemName: "circle.grid.hex.fill")
+                                .font(.system(size: 14))
+                                .foregroundColor(Color.goldOutline)
+                                .offset(
+                                    x: 0.8 * cos(Double(i) * .pi / 4),
+                                    y: 0.8 * sin(Double(i) * .pi / 4)
+                                )
+                        }
+                        
+                        Image(systemName: "circle.grid.hex.fill")
+                            .font(.system(size: 14))
+                            .foregroundColor(Color.yellow)
+                    }
                     Text("\(reward.goldCost) Gold")
                         .font(.subheadline)
                         .bold()
@@ -36,7 +49,7 @@ struct RewardRowView: View {
                 let currentGold = characterVM.character.gold
                 
                 let success = shopVM.purchaseReward(rewardID: reward.id, currentGold: currentGold)
-               
+                
                 if success{
                     characterVM.deductGold(amount: reward.goldCost)
                 } else {
@@ -44,7 +57,7 @@ struct RewardRowView: View {
                 }
             }
             .buttonStyle(.borderedProminent)
-            .tint(.yellow)
+            .tint(.yellowF)
             .foregroundColor(.black)
             .accessibilityIdentifier("BuyButton_\(reward.title)")
         }
@@ -59,8 +72,8 @@ struct RewardRowView: View {
         }
     }
 }
- 
- 
+
+
 #Preview {
     RewardRowView(reward: .mockReward)
         .environmentObject(ShopViewModel())

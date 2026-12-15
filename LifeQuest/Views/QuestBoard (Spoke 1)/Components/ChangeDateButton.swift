@@ -15,7 +15,7 @@ struct ChangeDateButton: View {
             Label("Change Date", systemImage: "calendar.badge.clock")
         }
         .buttonStyle(.bordered)
-        .tint(.blue)
+        .tint(Color.blueI)
         .accessibilityIdentifier("ChangeDateButton_\(questTitle)")
     }
 }

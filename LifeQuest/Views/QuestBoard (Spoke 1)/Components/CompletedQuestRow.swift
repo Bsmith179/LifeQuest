@@ -9,6 +9,7 @@ import SwiftUI
  
 struct CompletedQuestRow: View {
     let quest: Quest
+    
     var body: some View {
         VStack(alignment: .leading) {
             QuestRowBaseInfo(quest: quest)

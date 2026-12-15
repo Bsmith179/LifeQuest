@@ -62,8 +62,15 @@ struct AddQuestSheet: View {
                
                 Section(header: Text("Stat Categories")){
  
-                    ForEach(StatCategory.allCases, id: \.self){
-                        category in
+                    ForEach(StatCategory.allCases, id: \.self) { category in
+                        let toggleColor: Color = {
+                            switch category {
+                            case .strength: return Color.redS
+                            case .focus: return Color.yellowF
+                            case .intelligence: return Color.blueI
+                            case .charisma: return Color.purpleC
+                            }
+                        }()
                         Toggle(category.rawValue.capitalized, isOn: Binding(
                             get: {self.selectedCategories.contains(category)},
  
@@ -74,6 +81,7 @@ struct AddQuestSheet: View {
                                     self.selectedCategories.remove(category) }
                             }
                         ))
+                        .tint(toggleColor)
                         .accessibilityIdentifier("Category\(category.rawValue.capitalized)Toggle")
                     }
                 }

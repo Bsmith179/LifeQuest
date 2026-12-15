@@ -37,7 +37,7 @@ struct AbandonedQuestRow: View {
                     isShowingRecommitSheet = true
                 }
                 .buttonStyle(.borderedProminent)
-                .tint(.blue)
+                .tint(Color.yellowF)
                 .accessibilityIdentifier("RecommitButton_\(quest.title)")
             }
             .padding(.top, 4)

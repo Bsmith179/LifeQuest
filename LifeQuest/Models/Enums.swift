@@ -16,7 +16,7 @@ enum SyncStatus: String, Equatable, Sendable, Codable {
     case pending
 }
 enum StatCategory: String, Codable, CaseIterable {
-    case intelligence, strength, focus, charisma
+    case strength, focus, intelligence, charisma
 }
 enum QuestFrequency: String, Codable, CaseIterable {
     case oneOff, daily, weekly
