@@ -8,6 +8,7 @@
 
 /* Begin PBXBuildFile section */
 		2861BF3230D11516000C9073 /* Color+Hex.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2861BF3130D114FE000C9073 /* Color+Hex.swift */; };
+		2861BF4530D1797A000C9073 /* Screenshot 2026-12-15 at 8.33.08 AM.png in Resources */ = {isa = PBXBuildFile; fileRef = 2861BF4430D1797A000C9073 /* Screenshot 2026-12-15 at 8.33.08 AM.png */; };
 		289C9FA930BF3F90007EBCC9 /* Screenshot 2026-09-15 at 12.12.50 PM.png in Resources */ = {isa = PBXBuildFile; fileRef = 289C9FA030BF3F90007EBCC9 /* Screenshot 2026-09-15 at 12.12.50 PM.png */; };
 		289C9FAA30BF3F90007EBCC9 /* Screenshot 2026-11-03 at 11.01.18 AM.png in Resources */ = {isa = PBXBuildFile; fileRef = 289C9FA530BF3F90007EBCC9 /* Screenshot 2026-11-03 at 11.01.18 AM.png */; };
 		289C9FAB30BF3F90007EBCC9 /* Screenshot 2026-12-01 at 12.00.56 PM.png in Resources */ = {isa = PBXBuildFile; fileRef = 289C9FA730BF3F90007EBCC9 /* Screenshot 2026-12-01 at 12.00.56 PM.png */; };
@@ -38,6 +39,7 @@
 
 /* Begin PBXFileReference section */
 		2861BF3130D114FE000C9073 /* Color+Hex.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Color+Hex.swift"; sourceTree = "<group>"; };
+		2861BF4430D1797A000C9073 /* Screenshot 2026-12-15 at 8.33.08 AM.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "Screenshot 2026-12-15 at 8.33.08 AM.png"; sourceTree = "<group>"; };
 		288D772330ACA35600E020EA /* LifeQuestUITest.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = LifeQuestUITest.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
 		2895296530503FBC00C3ACFE /* LifeQuest.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = LifeQuest.app; sourceTree = BUILT_PRODUCTS_DIR; };
 		2895297B30503FBC00C3ACFE /* LifeQuestTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = LifeQuestTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
@@ -159,6 +161,7 @@
 		289C9FA830BF3F90007EBCC9 /* Screenshots */ = {
 			isa = PBXGroup;
 			children = (
+				2861BF4430D1797A000C9073 /* Screenshot 2026-12-15 at 8.33.08 AM.png */,
 				289C9F9F30BF3F90007EBCC9 /* Screenshot 2026-09-08 at 10.44.55 AM.png */,
 				289C9FA030BF3F90007EBCC9 /* Screenshot 2026-09-15 at 12.12.50 PM.png */,
 				289C9FA130BF3F90007EBCC9 /* Screenshot 2026-09-22 at 5.43.49 PM.png */,
@@ -303,6 +306,7 @@
 				289C9FA930BF3F90007EBCC9 /* Screenshot 2026-09-15 at 12.12.50 PM.png in Resources */,
 				289C9FAA30BF3F90007EBCC9 /* Screenshot 2026-11-03 at 11.01.18 AM.png in Resources */,
 				289C9FAB30BF3F90007EBCC9 /* Screenshot 2026-12-01 at 12.00.56 PM.png in Resources */,
+				2861BF4530D1797A000C9073 /* Screenshot 2026-12-15 at 8.33.08 AM.png in Resources */,
 				289C9FAC30BF3F90007EBCC9 /* Screenshot 2026-09-08 at 10.44.55 AM.png in Resources */,
 				289C9FAD30BF3F90007EBCC9 /* Screenshot 2026-09-22 at 5.43.49 PM.png in Resources */,
 				289C9FAE30BF3F90007EBCC9 /* Screenshot 2026-10-13 at 11.24.38 AM.png in Resources */,
