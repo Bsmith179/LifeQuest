@@ -87,6 +87,21 @@ extension Quest {
               syncStatus: .pending)
     }
     
+    static var weeklyMock: Quest {
+        Quest(title: "Test",
+              categories: [.strength],
+              difficultyMultiplier: 1.5,
+              frequency: .weekly,
+              status: .active,
+              earnedXP: 150,
+              earnedGold: 15,
+              earnedStat: 1,
+              startDate: Date(),
+              endDate: Calendar.current.date(byAdding: .day, value: 1, to: Date()),
+              streak: 5,
+              syncStatus: .pending)
+    }
+    
     static var oneOffMock: Quest {
         Quest(title: "Test",
               categories: [.strength],
@@ -141,4 +156,49 @@ extension Quest {
               streak: -10,
               syncStatus: .pending)
     }
+    
+    
+    static var dailyAbandonedMock2: Quest {
+        Quest(title: "Test",
+              categories: [.strength],
+              difficultyMultiplier: 1.5,
+              frequency: .daily,
+              status: .abandoned,
+              earnedXP: 150,
+              earnedGold: 15,
+              earnedStat: 1,
+              endDate: Calendar.current.date(byAdding: .day, value: 1, to: Date()),
+              streak: -2,
+              syncStatus: .pending)
+    }
+    
+    static var dailyAbandonedMock5: Quest {
+        Quest(title: "Test",
+              categories: [.strength],
+              difficultyMultiplier: 1.5,
+              frequency: .daily,
+              status: .abandoned,
+              earnedXP: 150,
+              earnedGold: 15,
+              earnedStat: 1,
+              endDate: Calendar.current.date(byAdding: .day, value: 1, to: Date()),
+              streak: -5,
+              syncStatus: .pending)
+    }
+    
+    static var weeklyAbandonedMock20: Quest {
+        Quest(title: "Test",
+              categories: [.strength],
+              difficultyMultiplier: 1.5,
+              frequency: .weekly,
+              status: .abandoned,
+              earnedXP: 150,
+              earnedGold: 15,
+              earnedStat: 1,
+              endDate: Calendar.current.date(byAdding: .day, value: 1, to: Date()),
+              streak: -20,
+              syncStatus: .pending)
+    }
+    
+    
 }

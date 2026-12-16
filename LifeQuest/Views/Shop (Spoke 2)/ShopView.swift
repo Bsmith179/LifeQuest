@@ -16,7 +16,7 @@ struct ShopView: View {
     var body: some View {
         NavigationView {
             ZStack {
-                Color.grayBG
+                Color("BgColor")
                     .ignoresSafeArea()
                 
                 VStack {

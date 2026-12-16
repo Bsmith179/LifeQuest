@@ -65,7 +65,7 @@ struct AddQuestSheet: View {
                     ForEach(StatCategory.allCases, id: \.self) { category in
                         let toggleColor: Color = {
                             switch category {
-                            case .strength: return Color.redS
+                            case .strength: return Color.redSt
                             case .focus: return Color.yellowF
                             case .intelligence: return Color.blueI
                             case .charisma: return Color.purpleC

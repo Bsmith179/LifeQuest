@@ -16,7 +16,7 @@ struct QuestBoardView: View {
         GeometryReader { geometry in
             NavigationView {
                 ZStack {
-                    Color.grayBG
+                    Color("BgColor")
                         .ignoresSafeArea()
 
                     List {
@@ -68,9 +68,14 @@ struct QuestBoardView: View {
 
     previewViewModel.activeQuests = [
         .dailyMock,
+        .weeklyMock,
         .dailyCompletedMock,
         .dailyUpcomingMock,
-        .dailyAbandonedMock
+        .dailyAbandonedMock,
+        .dailyAbandonedMock2,
+        .dailyAbandonedMock5,
+        .weeklyAbandonedMock20,
+        
     ]
 
     return QuestBoardView()

@@ -43,7 +43,7 @@ struct AbandonedQuestRow: View {
             .padding(.top, 4)
         }
         .padding(8)
-        .background(Color.red.opacity(0.1 + (0.08 * penaltyIntensity)))
+        .background(Color.red.opacity(0.1 + (0.1 * penaltyIntensity)))
         .cornerRadius(8)
         .sheet(isPresented: $isShowingRecommitSheet){
             ChangeDateSheet(quest: quest){ newStart, newEnd in

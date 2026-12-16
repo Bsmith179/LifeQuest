@@ -18,7 +18,7 @@ struct DashboardView: View {
         GeometryReader { geometry in
             NavigationStack {
                 ZStack {
-                    Color.grayBG
+                    Color("BgColor")
                         .ignoresSafeArea()
 
                     if geometry.size.width > geometry.size.height {
@@ -28,7 +28,7 @@ struct DashboardView: View {
                     }
                 }
                 .navigationTitle("Dashboard")
-                .toolbarBackground(Color.grayBG, for: .navigationBar)
+                .toolbarBackground(Color("BgColor"), for: .navigationBar)
                 .toolbarBackground(.visible, for: .navigationBar)
             }
         }
@@ -85,6 +85,7 @@ struct DashboardView: View {
                     .font(.system(size: 28, weight: .bold, design: .rounded))
                     .frame(maxWidth: .infinity, alignment: .leading)
                     .shadow(color: .black, radius: 0)
+                    .foregroundColor(Color("BaseFontColor"))
 
                 ZStack {
                     ForEach(0..<8) { i in
@@ -122,7 +123,7 @@ struct DashboardView: View {
                     title: "Strength",
                     current: characterVM.character.strength,
                     max: 99,
-                    color: Color.redS
+                    color: Color.redSt
                 )
 
                 StatMeterView(

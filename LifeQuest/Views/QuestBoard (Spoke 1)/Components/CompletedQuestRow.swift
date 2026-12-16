@@ -18,7 +18,6 @@ struct CompletedQuestRow: View {
         .padding(8)
         .background(Color.secondary.opacity(0.15))
         .cornerRadius(8)
-        .opacity(0.6)
     }
 }
  
