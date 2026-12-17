@@ -17,7 +17,12 @@ struct LifeQuestApp: App {
     
     var body: some Scene {
         WindowGroup {
-            DashboardView()
+            ZStack {
+                Color("BgColor")
+                    .ignoresSafeArea()
+
+                DashboardView()
+            }
                 .environmentObject(characterVM)
                 .environmentObject(questVM)
                 .environmentObject(shopVM)

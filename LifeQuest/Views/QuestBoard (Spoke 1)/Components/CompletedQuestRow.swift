@@ -9,6 +9,7 @@ import SwiftUI
  
 struct CompletedQuestRow: View {
     let quest: Quest
+    
     var body: some View {
         VStack(alignment: .leading) {
             QuestRowBaseInfo(quest: quest)
@@ -17,7 +18,6 @@ struct CompletedQuestRow: View {
         .padding(8)
         .background(Color.secondary.opacity(0.15))
         .cornerRadius(8)
-        .opacity(0.6)
     }
 }
  

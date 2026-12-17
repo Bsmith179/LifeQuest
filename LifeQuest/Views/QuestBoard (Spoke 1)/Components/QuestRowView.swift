@@ -27,10 +27,19 @@ struct QuestRowView: View {
 #Preview {
     QuestRowView(quest: .dailyMock)
         .padding()
+    QuestRowView(quest: .weeklyMock)
+        .padding()
     QuestRowView(quest: .dailyUpcomingMock)
         .padding()
     QuestRowView(quest: .dailyCompletedMock)
         .padding()
     QuestRowView(quest: .dailyAbandonedMock)
+        .padding()
+
+    QuestRowView(quest: .dailyAbandonedMock2)
+        .padding()
+    QuestRowView(quest: .dailyAbandonedMock5)
+        .padding()
+    QuestRowView(quest: .weeklyAbandonedMock20)
         .padding()
 }

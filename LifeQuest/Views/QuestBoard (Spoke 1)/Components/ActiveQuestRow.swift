@@ -40,7 +40,7 @@ struct ActiveQuestRow: View {
                     }
                 }
                 .buttonStyle(.borderedProminent)
-                .tint(.green)
+                .tint(.blueButton)
                 .accessibilityIdentifier("CompleteButton_\(quest.title)")
                
             }
